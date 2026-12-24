@@ -3,7 +3,7 @@ class Solution:
         # code here
         mp = {}
         low = 0
-        ans = 0
+        ans = -1
 
         for high in range(len(s)):
 
